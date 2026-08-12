@@ -10,8 +10,10 @@ RealTrainMod 非官方分支的 JavaScript API 原始碼對照資料。
 ## 內容
 
 - [完整 API 對照手冊](docs/RTM-JS-API-Comparison.md)
-- [RTM／NGTLib 相關公開函數簽章](data/RTM-JS-public-signatures.csv)
-- [兩個分支內建 JS 的實際呼叫紀錄](data/RTM-JS-bundled-observed-calls.csv)
+- [RTM／NGTLib 相關公開函數簽章（英文 CSV）](data/RTM-JS-public-signatures.csv)
+- [RTM／NGTLib 相關公開函數簽章（繁體中文 CSV）](data/RTM-JS-public-signatures.zh-TW.csv)
+- [兩個分支內建 JS 的實際呼叫紀錄（英文 CSV）](data/RTM-JS-bundled-observed-calls.csv)
+- [兩個分支內建 JS 的實際呼叫紀錄（繁體中文 CSV）](data/RTM-JS-bundled-observed-calls.zh-TW.csv)
 
 公開函數資料包含：
 
@@ -19,7 +21,10 @@ RealTrainMod 非官方分支的 JavaScript API 原始碼對照資料。
 - `import_package_needed`：是否需要 `importPackage`
 - `import_package_statement`：可直接使用的匯入語句
 - `java_type`：完整 Java 類別名稱
+- `purpose`：函數用途說明
 - 原始碼檔案與行號
+
+繁體中文版使用中文欄名，並將 API 分類、呼叫類型、import 判定、判定原因及函數用途翻譯為繁體中文；Java 類別名、函數簽章、程式碼與來源路徑則保留原文，便於直接搜尋原始碼。
 
 ## `importPackage` 判定
 
